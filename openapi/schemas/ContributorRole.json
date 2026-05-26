@@ -1,0 +1,27 @@
+{
+    "type": "object",
+    "description": "A contributor role with counts.",
+    "externalDocs": {
+        "description": "ContributorRole",
+        "url": "https://opensubsonic.netlify.app/docs/responses/contributorrole/"
+    },
+    "properties": {
+        "value": {
+            "type": "string",
+            "description": "The role name as stored by the server. Lowercase recommended."
+        },
+        "songCount": {
+            "type": "integer",
+            "description": "Number of songs with at least one contributor in this role."
+        },
+        "albumCount": {
+            "type": "integer",
+            "description": "Number of albums with at least one contributor in this role."
+        }
+    },
+    "required": [
+        "value",
+        "songCount",
+        "albumCount"
+    ]
+}

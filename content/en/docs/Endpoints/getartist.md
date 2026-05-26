@@ -16,6 +16,7 @@ Returns details for an artist, including a list of albums. This method organizes
 | Parameter | Req. | OpenS. | Default | Comment |
 | --- | --- | --- | --- | --- |
 | `id` | **Yes** |  |    | The artist ID. |
+| `role` | No | **Yes** |    | If provided, only return albums and songs where this artist has the specified contributor role (e.g., `producer`, `composer`). Case-insensitive. When omitted, existing behaviour is preserved. Requires extension `contributorBrowse`. |
 
 ### Example
 

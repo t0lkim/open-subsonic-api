@@ -91,6 +91,24 @@
                 "schema": {
                     "type": "string"
                 }
+            },
+            {
+                "name": "contributorRole",
+                "in": "query",
+                "description": "[OS] Filter results to songs/albums/artists where a contributor has this role. Case-insensitive. Requires extension `contributorBrowse`.",
+                "required": false,
+                "schema": {
+                    "type": "string"
+                }
+            },
+            {
+                "name": "contributorName",
+                "in": "query",
+                "description": "[OS] Filter results to songs/albums/artists where a contributor's name matches (substring, case-insensitive). Requires extension `contributorBrowse`.",
+                "required": false,
+                "schema": {
+                    "type": "string"
+                }
             }
         ],
         "responses": {
@@ -168,6 +186,14 @@
                             "musicFolderId": {
                                 "type": "string",
                                 "description": "(Since 1.12.0) Only return albums in the music folder with the given ID. See `getMusicFolders`."
+                            },
+                            "contributorRole": {
+                                "type": "string",
+                                "description": "[OS] Filter results to songs/albums/artists where a contributor has this role. Case-insensitive. Requires extension `contributorBrowse`."
+                            },
+                            "contributorName": {
+                                "type": "string",
+                                "description": "[OS] Filter results to songs/albums/artists where a contributor's name matches (substring, case-insensitive). Requires extension `contributorBrowse`."
                             }
                         },
                         "required": [

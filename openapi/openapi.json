@@ -195,6 +195,9 @@
         "/rest/getChatMessages": {
             "$ref": "./endpoints/getChatMessages.json"
         },
+        "/rest/getContributorRoles": {
+            "$ref": "./endpoints/getContributorRoles.json"
+        },
         "/rest/getCoverArt": {
             "$ref": "./endpoints/getCoverArt.json"
         },
@@ -451,6 +454,18 @@
             },
             "Contributor": {
                 "$ref": "./schemas/Contributor.json"
+            },
+            "ContributorRole": {
+                "$ref": "./schemas/ContributorRole.json"
+            },
+            "ContributorRoles": {
+                "$ref": "./schemas/ContributorRoles.json"
+            },
+            "GetContributorRolesSuccessResponse": {
+                "$ref": "./endpoints/getContributorRoles/GetContributorRolesSuccessResponse.json"
+            },
+            "GetContributorRolesResponse": {
+                "$ref": "./endpoints/getContributorRoles/GetContributorRolesResponse.json"
             },
             "ReplayGain": {
                 "$ref": "./schemas/ReplayGain.json"

@@ -1,0 +1,17 @@
+{
+    "type": "object",
+    "description": "Contributor roles list.",
+    "externalDocs": {
+        "description": "ContributorRoles",
+        "url": "https://opensubsonic.netlify.app/docs/responses/contributorroles/"
+    },
+    "properties": {
+        "role": {
+            "type": "array",
+            "items": {
+                "$ref": "./ContributorRole.json"
+            },
+            "description": "List of contributor roles"
+        }
+    }
+}

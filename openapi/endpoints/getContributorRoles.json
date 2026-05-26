@@ -1,0 +1,73 @@
+{
+    "get": {
+        "summary": "Returns all contributor roles.",
+        "description": "OpenSubsonic extension name `contributorBrowse` (As returned by `getOpenSubsonicExtensions`). Returns the list of distinct contributor roles present in the library, with song and album counts.",
+        "operationId": "getContributorRoles",
+        "tags": [
+            "Browsing",
+            "Extension"
+        ],
+        "parameters": [],
+        "responses": {
+            "200": {
+                "description": "Successful or failed response",
+                "content": {
+                    "application/json": {
+                        "schema": {
+                            "$ref": "./getContributorRoles/GetContributorRolesResponse.json"
+                        }
+                    }
+                }
+            },
+            "404": {
+                "description": "Extension not supported."
+            }
+        },
+        "externalDocs": {
+            "description": "getContributorRoles",
+            "url": "https://opensubsonic.netlify.app/docs/endpoints/getcontributorroles/"
+        }
+    },
+    "post": {
+        "summary": "Returns all contributor roles.",
+        "description": "OpenSubsonic extension name `contributorBrowse` (As returned by `getOpenSubsonicExtensions`). Returns the list of distinct contributor roles present in the library, with song and album counts.\n\nRequires OpenSubsonic extension name `formPost` (As returned by `getOpenSubsonicExtensions`)",
+        "operationId": "postGetContributorRoles",
+        "tags": [
+            "Browsing"
+        ],
+        "requestBody": {
+            "required": false,
+            "content": {
+                "application/x-www-form-urlencoded": {
+                    "schema": {
+                        "type": "object",
+                        "properties": {}
+                    }
+                }
+            }
+        },
+        "parameters": [],
+        "responses": {
+            "200": {
+                "description": "Successful or failed response",
+                "content": {
+                    "application/json": {
+                        "schema": {
+                            "$ref": "./getContributorRoles/GetContributorRolesResponse.json"
+                        }
+                    }
+                }
+            },
+            "404": {
+                "description": "Extension not supported."
+            },
+            "405": {
+                "$ref": "../responses/HTTPFormPostNotSupported.json"
+            }
+        },
+        "externalDocs": {
+            "description": "getContributorRoles",
+            "url": "https://opensubsonic.netlify.app/docs/endpoints/getcontributorroles/"
+        }
+    }
+}

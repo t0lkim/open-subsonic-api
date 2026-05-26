@@ -15,6 +15,15 @@
                 "schema": {
                     "type": "string"
                 }
+            },
+            {
+                "name": "role",
+                "in": "query",
+                "description": "[OS] If provided, only return albums and songs where this artist has the specified contributor role. Case-insensitive. Requires extension `contributorBrowse`.",
+                "required": false,
+                "schema": {
+                    "type": "string"
+                }
             }
         ],
         "responses": {
@@ -51,6 +60,10 @@
                             "id": {
                                 "type": "string",
                                 "description": "The artist ID."
+                            },
+                            "role": {
+                                "type": "string",
+                                "description": "[OS] If provided, only return albums and songs where this artist has the specified contributor role. Case-insensitive. Requires extension `contributorBrowse`."
                             }
                         },
                         "required": [

@@ -27,6 +27,8 @@ Music is organized according to ID3 tags.
 | `songCount` | No |   | 20  | Maximum number of songs to return. |
 | `songOffset` | No |   | 0   | Search result offset for songs. Used for paging. |
 | `musicFolderId` | No |   |     | (Since [1.12.0](../../subsonic-versions)) Only return results from music folder with the given ID. See `getMusicFolders`. |
+| `contributorRole` | No | **Yes** |     | Filter results to songs/albums/artists where a contributor has this role (e.g., `producer`, `engineer`). Case-insensitive. May be combined with `contributorName` and/or `query`. Requires extension `contributorBrowse`. |
+| `contributorName` | No | **Yes** |     | Filter results to songs/albums/artists where a contributor's name matches (substring, case-insensitive). May be combined with `contributorRole` and/or `query`. Requires extension `contributorBrowse`. |
 
 {{< alert color="warning" title="OpenSubsonic" >}}
 Servers must support an **empty query** and return all the data to allow clients to properly access all the media information for offline sync.
